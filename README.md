@@ -3593,6 +3593,7 @@
 
 - [Awesome-World-Model-for-Autonomous-Driving](https://github.com/LMD0311/Awesome-World-Model)
 - [Awesome-World-Model-for-Robotics](https://github.com/leofan90/Awesome-World-Models)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Awesome World Models for Healthcare](https://github.com/chengwang96/Awesome-World-Models-for-Healthcare)
 - [General World Models Survey](https://github.com/GigaAI-research/General-World-Models-Survey)
 - [Physics Cognition in Video Generation](https://github.com/minnie-lin/Awesome-Physics-Cognition-based-Video-Generation)
