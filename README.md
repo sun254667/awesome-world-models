@@ -2282,6 +2282,11 @@
 
 #### 8.1.6 Policy Evaluation with World Models
 
+- **Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics**
+  - Publication: GitHub 2026
+  - Highlights: Open-source MuJoCo Push-T and Push-L simulator with exact ground-truth state; its Fidelity Benchmark runs each policy in physics and inside a learned world model and compares the rankings (Spearman, MMRV) and per-policy scoring bias.
+  - Paper Link: [GitHub](https://github.com/CLICKPCLICK/modo-sim) | [Website](https://huggingface.co/spaces/clickpclick/modo-pusht-env)
+
 - **SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generation**
   - Publication: arXiv 2026
   - Highlights: Evaluates robot foundation models via self-consistent video generation.
