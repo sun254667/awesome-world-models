@@ -1354,6 +1354,11 @@
   - Highlights: Inverting the Bellman equation to derive world models from Q-values.
   - Paper Link: [arXiv](https://arxiv.org/abs/2606.21173)
 
+- **Look Back: Reinforcement Learning with Counterfactual World Models**
+  - Publication: arXiv 2026
+  - Highlights: Learns counterfactual world models that predict the outcome of alternative actions under the same environmental randomness, and uses them as policy-gradient baselines to separate action effects from luck.
+  - Paper Link: [arXiv](https://arxiv.org/abs/2611.29259) | [Code](https://github.com/ToghrulAbbasov19/look-back)
+
 - **DreamerV4: Training Agents Inside of Scalable World Models**
   - Publication: arXiv 2025
   - Highlights: Trains agents inside of scalable world models.
@@ -1378,6 +1383,11 @@
   - Publication: arXiv 2019
   - Highlights: Learns behaviors by latent imagination.
   - Paper Link: [arXiv](https://arxiv.org/abs/1912.01603) | [Code](https://github.com/danijar/dreamer) | [Website](https://danijar.com/project/dreamer/)
+
+- **MABL: Bi-Level Latent-Variable World Model for Sample-Efficient Multi-Agent Reinforcement Learning**
+  - Publication: AAMAS 2024
+  - Highlights: A bi-level latent world model for multi-agent RL that uses a global latent state during centralized training and per-agent latent states for decentralized execution.
+  - Paper Link: [arXiv](https://arxiv.org/abs/2304.06011) | [Code](https://github.com/aravindvenu7/MABL)
 
 ### 7.2 Continuous Control
 
