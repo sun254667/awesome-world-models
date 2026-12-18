@@ -181,6 +181,10 @@
 
 ## 🧪 Tutorials & Starter Resources
 
+- **AI Dataset Atlas: Dataset Selection Guide and Blank Research Record**
+  - Resource: [Public guide and blank CSV/HTML records](https://worldmodelsatlas.site/ai-dataset-atlas) (worksheet version: 2026-12-12).
+  - Highlights: Source-linked guidance on distinguishing robot-action, egocentric-video and navigation/simulation data, with blank records for task, version/split, terms, baseline and evaluation choices.
+
 - **Nano World Models: A Minimalist Implementation of Future Video Prediction**
   - Publication: arXiv 2026
   - Highlights: A minimalist implementation of future video prediction with unified interface.
