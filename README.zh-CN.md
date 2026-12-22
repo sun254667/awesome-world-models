@@ -650,6 +650,11 @@
 
 ### 4.7 通用基础世界模型
 
+- **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**
+  - 发表：arXiv 2026
+  - 亮点：在空间推理中，模型自主选择何时使用语言、深度、运动、相机位姿或想象的视图。
+  - 论文链接：[arXiv](https://arxiv.org/abs/2610.32177) | [项目仓库](https://github.com/neuroailab/psi-0.6)
+
 - **Cosmos 3: Omnimodal World Models for Physical AI**
   - 发表：arXiv 2026
   - 亮点：NVIDIA面向物理AI的全模态世界模型。

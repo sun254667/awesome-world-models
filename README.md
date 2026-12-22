@@ -768,6 +768,11 @@
 
 ### 4.7 General Foundation World Models
 
+- **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**
+  - Publication: arXiv 2026
+  - Highlights: A single model learns when to use words, depth, motion, camera pose or imagined views as intermediate steps in spatial reasoning.
+  - Paper Link: [arXiv](https://arxiv.org/abs/2610.32177) | [GitHub](https://github.com/neuroailab/psi-0.6)
+
 - **Cosmos 3: Omnimodal World Models for Physical AI**
   - Publication: arXiv 2026
   - Highlights: NVIDIA's omnimodal world models for Physical AI.
