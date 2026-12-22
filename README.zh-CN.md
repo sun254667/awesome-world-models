@@ -270,6 +270,11 @@
 
 ### 4.2 视觉/视频世界模型
 
+- **Zero-shot World Models Are Developmentally Efficient Learners**
+  - 发表：arXiv 2026
+  - 亮点：通过干预视频中的局部图像块，零样本推断运动、深度和物体边界。
+  - 论文链接：[arXiv](https://arxiv.org/abs/2604.10333) | [代码](https://github.com/awwkl/ZWM)
+
 - **Advancing Open-source World Models (LingBot-World)**
   - 发表：arXiv 2026
   - 亮点：源自视频生成的开源世界模拟器，具有高保真度和稳健动力学。

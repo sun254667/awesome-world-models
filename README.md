@@ -330,6 +330,11 @@
   - Highlights: Orients latent actions for video world modeling.
   - Paper Link: [arXiv](https://arxiv.org/abs/2602.10104)
 
+- **Zero-shot World Models Are Developmentally Efficient Learners**
+  - Publication: arXiv 2026
+  - Highlights: A masked video predictor uses changes to visible patches to infer motion, depth and object boundaries without task-specific training.
+  - Paper Link: [arXiv](https://arxiv.org/abs/2604.10333) | [Code](https://github.com/awwkl/ZWM)
+
 - **Advancing Open-source World Models (LingBot-World)**
   - Publication: arXiv 2026
   - Highlights: Open-sourced world simulator stemming from video generation with high fidelity and robust dynamics.
